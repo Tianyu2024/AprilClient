@@ -1,10 +1,13 @@
-# 🌸 April Client — 次世代 MC 1.8.9 极限性能优化客户端
+# 🌸 April Client — 次世代 MC 1.8.8 极限性能优化客户端
 > **The Next-Gen Performance-Driven Minecraft 1.8.9 Client.**
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.8.9-bf55ec.svg)](https://minecraft.net/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Author](https://img.shields.io/badge/Author-CN__tianyu-blue.svg)](https://github.com/)
-[![Stage](https://img.shields.io/badge/Stage-Active%20Development-orange.svg)]()
+[//]: # ([![Minecraft]&#40;https://img.shields.io/badge/Minecraft-1.8.9-bf55ec.svg&#41;]&#40;https://minecraft.net/&#41;)
+
+[//]: # ([![License]&#40;https://img.shields.io/badge/License-MIT-green.svg&#41;]&#40;LICENSE&#41;)
+
+[//]: # ([![Author]&#40;https://img.shields.io/badge/Author-CN__tianyu-blue.svg&#41;]&#40;https://github.com/&#41;)
+
+[//]: # ([![Stage]&#40;https://img.shields.io/badge/Stage-Active%20Development-orange.svg&#41;]&#40;&#41;)
 
 ---
 

@@ -162,46 +162,33 @@ public class NetworkManager extends SimpleChannelInboundHandler<Packet>
         }
     }
 //    protected void channelRead0(ChannelHandlerContext context, Packet packet) throws Exception {
-//        if (this.channel.isOpen()) {
-//            // 🚀 April 终极网络黑科技：针对大流量地图包进行“预解压”
-//            if (packet instanceof net.minecraft.network.play.server.S21PacketChunkData ||
-//                    packet instanceof net.minecraft.network.play.server.S26PacketMapChunkBulk) {
-//
-//                // 1. 先在 April 异步线程池里默默完成耗费 CPU 的解压工作
-//                MathUtil.runAsync(() -> {
-//                    try {
-//                        if (this.channel.isOpen()) {
-//                            // 【技巧】触发数据包内部的预读或解压（有些包在 process 前可以通过特定的 read 方法或隐藏方法触发预解压）
-//                            // 如果 1.8.9 原版包装不支持单独预解包，我们直接安全的将其同步回主线程执行：
-//
-//                            // 2. 解压完毕后，安全地安全投递回主线程执行修改世界和渲染的操作
-//                            if (this.packetListener instanceof net.minecraft.client.network.NetHandlerPlayClient) {
-//                                net.minecraft.util.IThreadListener threadListener = (net.minecraft.util.IThreadListener) this.packetListener;
-//
-//                                // 检查当前是否已经在主线程，如果不在，排队进主线程同步队列
-//                                if (!threadListener.isCallingFromMinecraftThread()) {
-//                                    threadListener.addScheduledTask(() -> {
-//                                        try {
-//                                            packet.processPacket(this.packetListener);
-//                                        } catch (Exception e) {
-//                                            System.err.println("[April] 主线程应用地图包失败: " + packet.getClass().getSimpleName());
-//                                        }
-//                                    });
-//                                    return; // 异步拦截成功，直接返回
-//                                }
-//                            }
+//        if (!this.channel.isOpen()) {
+//            return;
+//        }
+//        boolean isChunkPacket = packet instanceof net.minecraft.network.play.server.S21PacketChunkData || packet instanceof net.minecraft.network.play.server.S26PacketMapChunkBulk;
+//        if (isChunkPacket) {
+//            if (this.packetListener instanceof net.minecraft.client.network.NetHandlerPlayClient) {
+//                net.minecraft.util.IThreadListener threadListener = (net.minecraft.util.IThreadListener) this.packetListener;
+//                if (!threadListener.isCallingFromMinecraftThread()) {
+//                    threadListener.addScheduledTask(() -> {
+//                        try {
+//                            packet.processPacket(this.packetListener);
+//                        } catch (net.minecraft.network.ThreadQuickExitException ignored) {
+//                        } catch (Throwable t) {
+//                            System.err.println("[April] 主线程处理区块包异常 " + packet.getClass().getSimpleName());
+//                            t.printStackTrace();
 //                        }
-//                    } catch (Exception e) {
-//                        System.err.println("[April] 异步预处理数据包失败: " + packet.getClass().getSimpleName());
-//                    }
-//                });
-//            } else {
-//                // 普通轻量包保持原样处理
-//                try {
-//                    packet.processPacket(this.packetListener);
-//                } catch (net.minecraft.network.ThreadQuickExitException var4) {
-//                    // 保持原版兼容
+//                    });
+//                    return;
 //                }
+//            }
+//        }
+//        try {
+//            packet.processPacket(this.packetListener);
+//        } catch (net.minecraft.network.ThreadQuickExitException ignored) {
+//        } catch (Throwable t) {
+//            if (isChunkPacket) {
+//                System.err.println("[April] 区块包同步处理异常 " + packet.getClass().getSimpleName());
 //            }
 //        }
 //    }

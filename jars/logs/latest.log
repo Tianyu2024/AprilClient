@@ -1,41 +1,49 @@
-[22:19:27] [Client thread/INFO]: Setting user: Player671
-[22:19:27] [Client thread/INFO]: (Session ID is token:0:Player671)
-[22:19:27] [Client thread/INFO]: LWJGL Version: 2.9.4
-[22:19:29] [Client thread/INFO]: Reloading ResourceManager: Default
-[22:19:29] [Sound Library Loader/INFO]: Starting up SoundSystem...
-[22:19:29] [Thread-6/INFO]: Initializing LWJGL OpenAL
-[22:19:29] [Thread-6/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
-[22:19:30] [Thread-6/INFO]: OpenAL initialized.
-[22:19:30] [Sound Library Loader/INFO]: Sound engine started
-[22:19:32] [Client thread/INFO]: Created: 512x512 textures-atlas
-[22:19:59] [Server thread/INFO]: Starting integrated minecraft server version 1.8.8
-[22:19:59] [Server thread/INFO]: Generating keypair
-[22:19:59] [Server thread/INFO]: Preparing start region for level 0
-[22:19:59] [Server thread/INFO]: Changing view distance to 6, from 10
-[22:20:00] [Server thread/INFO]: Player671[local:E:ed2bc492] logged in with entity id 279 at (-216.422636641898, 67.0, 181.59911316649692)
-[22:20:00] [Server thread/INFO]: Player671 joined the game
-[22:20:00] [Server thread/INFO]: Saving and pausing game...
-[22:20:00] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
-[22:20:00] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
-[22:20:00] [Server thread/INFO]: Saving chunks for level 'New World'/The End
-[22:24:48] [Server thread/INFO]: Saving and pausing game...
-[22:24:48] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
-[22:24:49] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
-[22:24:49] [Server thread/INFO]: Saving chunks for level 'New World'/The End
-[22:24:53] [Server thread/INFO]: Saving and pausing game...
-[22:24:53] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
-[22:24:54] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
-[22:24:54] [Server thread/INFO]: Saving chunks for level 'New World'/The End
-[22:25:25] [Server thread/INFO]: Saving and pausing game...
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/The End
-[22:25:25] [Server thread/INFO]: Stopping server
-[22:25:25] [Server thread/INFO]: Saving players
-[22:25:25] [Server thread/INFO]: Saving worlds
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
-[22:25:25] [Server thread/INFO]: Saving chunks for level 'New World'/The End
-[22:25:27] [Client thread/INFO]: Stopping!
-[22:25:27] [Client thread/INFO]: SoundSystem shutting down...
-[22:25:27] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+[21:59:50] [Client thread/INFO]: Setting user: Player812
+[21:59:50] [Client thread/INFO]: (Session ID is token:0:Player812)
+[21:59:51] [Client thread/INFO]: LWJGL Version: 2.9.4
+[21:59:53] [Client thread/INFO]: Reloading ResourceManager: Default
+[21:59:53] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[21:59:53] [Thread-6/INFO]: Initializing LWJGL OpenAL
+[21:59:53] [Thread-6/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[21:59:53] [Thread-6/INFO]: OpenAL initialized.
+[21:59:54] [Sound Library Loader/INFO]: Sound engine started
+[21:59:56] [Client thread/INFO]: Created: 512x512 textures-atlas
+[21:59:59] [Server thread/INFO]: Starting integrated minecraft server version 1.8.8
+[21:59:59] [Server thread/INFO]: Generating keypair
+[22:00:00] [Server thread/INFO]: Preparing start region for level 0
+[22:00:01] [Server thread/INFO]: Changing view distance to 6, from 10
+[22:00:01] [Server thread/INFO]: Player812[local:E:4f26b781] logged in with entity id 263 at (588.9640783884315, 64.0, 214.7712949095088)
+[22:00:01] [Server thread/INFO]: Player812 joined the game
+[22:00:18] [Server thread/INFO]: Saving and pausing game...
+[22:00:18] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Overworld
+[22:00:18] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Nether
+[22:00:18] [Server thread/INFO]: Saving chunks for level 'mcpworld'/The End
+[22:00:22] [Server thread/INFO]: Saving and pausing game...
+[22:00:22] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Overworld
+[22:00:22] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Nether
+[22:00:22] [Server thread/INFO]: Saving chunks for level 'mcpworld'/The End
+[22:00:23] [Server thread/INFO]: Stopping server
+[22:00:23] [Server thread/INFO]: Saving players
+[22:00:23] [Server thread/INFO]: Saving worlds
+[22:00:23] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Overworld
+[22:00:23] [Server thread/INFO]: Saving chunks for level 'mcpworld'/Nether
+[22:00:23] [Server thread/INFO]: Saving chunks for level 'mcpworld'/The End
+[22:00:25] [Server thread/INFO]: Starting integrated minecraft server version 1.8.8
+[22:00:25] [Server thread/INFO]: Generating keypair
+[22:00:25] [Server thread/INFO]: Preparing start region for level 0
+[22:00:25] [Server thread/INFO]: Changing view distance to 6, from 10
+[22:00:25] [Server thread/INFO]: Player812[local:E:111963ab] logged in with entity id 911 at (-215.6693221375771, 67.0, 184.02258167108266)
+[22:00:25] [Server thread/INFO]: Player812 joined the game
+[22:00:33] [Server thread/INFO]: Saving and pausing game...
+[22:00:33] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[22:00:34] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[22:00:34] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[22:00:34] [Server thread/INFO]: Stopping server
+[22:00:34] [Server thread/INFO]: Saving players
+[22:00:34] [Server thread/INFO]: Saving worlds
+[22:00:34] [Server thread/INFO]: Saving chunks for level 'New World'/Overworld
+[22:00:34] [Server thread/INFO]: Saving chunks for level 'New World'/Nether
+[22:00:34] [Server thread/INFO]: Saving chunks for level 'New World'/The End
+[22:00:35] [Client thread/INFO]: Stopping!
+[22:00:35] [Client thread/INFO]: SoundSystem shutting down...
+[22:00:35] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com

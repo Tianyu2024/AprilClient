@@ -15,18 +15,40 @@ public class ClippingHelper
     /**
      * Returns true if the box is inside all 6 clipping planes, otherwise returns false.
      */
-    public boolean isBoxInFrustum(double p_78553_1_, double p_78553_3_, double p_78553_5_, double p_78553_7_, double p_78553_9_, double p_78553_11_)
+//    public boolean isBoxInFrustum(double p_78553_1_, double p_78553_3_, double p_78553_5_, double p_78553_7_, double p_78553_9_, double p_78553_11_)
+//    {
+//        for (int i = 0; i < 6; ++i)
+//        {
+//            float[] afloat = this.frustum[i];
+//
+//            if (this.dot(afloat, p_78553_1_, p_78553_3_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_3_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_9_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_9_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_3_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_3_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_9_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_9_, p_78553_11_) <= 0.0D)
+//            {
+//                return false;
+//            }
+//        }
+//
+//        return true;
+//    }
+    public boolean isBoxInFrustum(double minX, double minY, double minZ, double maxX, double maxY, double maxZ)
     {
         for (int i = 0; i < 6; ++i)
         {
-            float[] afloat = this.frustum[i];
+            float[] plane = this.frustum[i];
+            double a = plane[0];
+            double b = plane[1];
+            double c = plane[2];
+            double d = plane[3];
 
-            if (this.dot(afloat, p_78553_1_, p_78553_3_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_3_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_9_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_9_, p_78553_5_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_3_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_3_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_1_, p_78553_9_, p_78553_11_) <= 0.0D && this.dot(afloat, p_78553_7_, p_78553_9_, p_78553_11_) <= 0.0D)
+            double x = a > 0 ? maxX : minX;
+            double y = b > 0 ? maxY : minY;
+            double z = c > 0 ? maxZ : minZ;
+
+            double dot = a * x + b * y + c * z + d;
+            if (dot <= 0.0D)
             {
                 return false;
             }
         }
-
         return true;
     }
 }
